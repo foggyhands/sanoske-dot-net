@@ -34,7 +34,11 @@ body {
     margin: 0;
     padding: 18px;
     color: var(--ink);
-    background: #171512;
+    background-color: white;
+    background-image: url("https://64.media.tumblr.com/b435c5f4f58a551bc2a04d3baf0966ec/28df75b586705f4b-be/s1280x1920/5212a899bdbd5f65ccc29ed438adbf5c1fb1f3ee.png");
+    background-repeat: repeat;
+    background-position: center;
+    background-attachment: fixed;
     font-family: "EB Garamond", Georgia, serif;
 }
 
