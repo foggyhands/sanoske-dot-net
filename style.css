@@ -32,7 +32,7 @@ html {
 body {
     min-height: 100vh;
     margin: 0;
-    padding: 18px;
+    padding: 12px;
     color: var(--ink);
     background-color: white;
     background-image: url("https://64.media.tumblr.com/b435c5f4f58a551bc2a04d3baf0966ec/28df75b586705f4b-be/s1280x1920/5212a899bdbd5f65ccc29ed438adbf5c1fb1f3ee.png");
@@ -46,11 +46,10 @@ body {
 
 .page-frame {
     position: relative;
-    width: min(100%, 1180px);
-    min-height: calc(100vh - 36px);
+    width: min(100%, 1400px);
+    min-height: calc(100vh - 16px);
     margin: 0 auto;
-    padding: 25px;
-
+    padding: 15px;
     background: var(--paper);
 
     border: 75px solid transparent;
@@ -72,6 +71,26 @@ body {
     border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
 
     background: rgba(226,217,191,.75);
+}
+
+/* MASTHEAD HEADING AND CAT DECORATIONS */
+
+.masthead-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.masthead-text {
+    text-align: center;
+}
+
+.masthead-cat {
+    width: 145px;
+    height: 170px;
+    object-fit: contain;
+    flex-shrink: 0;
 }
 
 /* DECORATIVE CORNERS */
@@ -118,11 +137,12 @@ body {
     margin: 0;
     color: var(--burgundy);
     font-family: "Cokenvat";
-    font-size: clamp(3.5rem, 9vw, 6.5rem);
+    font-size: clamp(3rem, 7vw, 6.5rem);
     font-weight: normal;
     line-height: 1.2;
     letter-spacing: .015em;
     text-decoration: none;
+    white-space: nowrap;
 }
 
 /* SUBTITLE */
@@ -130,8 +150,8 @@ body {
 .site-subtitle {
     margin: 5px 0 20px;
     color: var(--burgundy);
-    font-size: clamp(1rem, 2.3vw, 1.35rem);
-    font-weight: 700;
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 400;
     letter-spacing: .11em;
     text-transform: uppercase;
 }
@@ -209,12 +229,14 @@ a:focus-visible {
 
 @media (max-width: 650px) {
     body {
-        padding: 10px;
+        padding: 5px;
     }
 
     .page-frame {
-        min-height: calc(100vh - 20px);
-        padding: 10px;
+        width: 100%;
+        min-height: calc(100vh - 10px);
+        padding: 8px;
+        border-width: 15px;
     }
 
     .masthead {
@@ -222,8 +244,19 @@ a:focus-visible {
         padding: 28px 12px 0;
     }
 
+   .masthead-heading {
+        gap: 5px;
+    }
+
+    .masthead-cat {
+        width: 65px;
+        height: 100px;
+    }
+
     .site-title {
-        font-size: clamp(3rem, 13vw, 5rem);
+        white-space: normal;
+        font-size: clamp(2rem, 8vw, 3rem);
+        line-height: 1;
     }
 
     .site-subtitle {
