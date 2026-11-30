@@ -3,13 +3,15 @@
    Style inspired by this AO3 skin: https://github.com/memorizingthedigitsofpi/medieval-times-AO3-skin
    ========================================================= */
 
+
 :root {
     --paper: #e2d9bf;
     --paper-light: #eee7d3;
     --ink: #30291f;
-    --burgundy: #90323a;
+    --burgundy: #a20d43;
+    --burgundy-dark: #760b34;
     --gold: #b59b61;
-    --border: #a68b59;
+    --gold-light: #d4c18e;
 }
 
 * {
@@ -21,169 +23,259 @@ html {
 }
 
 body {
+    min-height: 100vh;
     margin: 0;
-    padding: 30px;
-    background: #c8b995;
+    padding: 18px;
     color: var(--ink);
-    font-family: Georgia, "Times New Roman", serif;
-    line-height: 1.7;
+    background: #171512;
+    font-family: "EB Garamond", Georgia, serif;
 }
 
-/* PAGE FRAME */
+/* PARCHMENT PAGE */
 
-body::before {
+.page-frame {
+    position: relative;
+    width: min(100%, 1180px);
+    min-height: calc(100vh - 36px);
+    margin: 0 auto;
+    padding: 14px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(255,255,255,.32),
+            transparent 65%
+        ),
+        repeating-linear-gradient(
+            0deg,
+            rgba(95,69,35,.025) 0 1px,
+            transparent 1px 4px
+        ),
+        var(--paper);
+
+    border: 1px solid #8e784e;
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 0 4px var(--gold),
+        0 0 0 6px #7e693f,
+        0 12px 35px rgba(0,0,0,.4);
+}
+
+.page-frame::before {
     content: "";
-    position: fixed;
-    inset: 12px;
-    border: 4px double var(--border);
+    position: absolute;
+    inset: 8px;
+    z-index: 0;
+    border: 1px solid var(--burgundy);
     pointer-events: none;
-    z-index: 10;
 }
 
-header,
-main,
-footer {
-    max-width: 1050px;
-    margin: auto;
-}
+/* MASTHEAD */
 
-/* HEADER */
-
-header {
-    padding: 65px 30px 35px;
+.masthead {
+    position: relative;
+    z-index: 1;
+    min-height: 220px;
+    padding: 25px 24px 0;
     text-align: center;
-    background: var(--paper);
-    border: 5px double var(--border);
-    outline: 1px solid var(--burgundy);
-    outline-offset: 5px;
+    border: 1px solid var(--burgundy);
+    background: rgba(226,217,191,.58);
 }
 
-.logo {
-    display: block;
+/* DECORATIVE CORNERS */
+
+.corner {
+    position: absolute;
+    z-index: 2;
     color: var(--burgundy);
-    text-decoration: none;
-    font-size: clamp(3rem, 9vw, 7rem);
-    font-weight: bold;
-    letter-spacing: .04em;
-    line-height: 1.2;
-    text-shadow: 2px 3px 0 rgba(100, 50, 30, .15);
+    font-family: Georgia, serif;
+    font-size: 34px;
+    line-height: 1;
+    text-shadow: 1px 1px 0 var(--gold-light);
+    pointer-events: none;
 }
 
-.logo span {
+.corner-tl {
+    top: 7px;
+    left: 8px;
+    transform: rotate(-45deg);
+}
+
+.corner-tr {
+    top: 7px;
+    right: 8px;
+    transform: rotate(45deg) scaleX(-1);
+}
+
+.corner-bl {
+    bottom: 7px;
+    left: 8px;
+    transform: rotate(-135deg);
+}
+
+.corner-br {
+    right: 8px;
+    bottom: 7px;
+    transform: rotate(135deg) scaleX(-1);
+}
+
+/* FRAKTUR TITLE */
+
+.site-title {
+    display: inline-block;
+    margin: 0;
+    color: var(--burgundy);
+
+    font-family:
+        "UnifrakturMaguntia",
+        "Old English Text MT",
+        fantasy;
+
+    font-size: clamp(3.5rem, 9vw, 6.5rem);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: .015em;
+    text-decoration: none;
+
+    text-shadow:
+        1px 1px 0 var(--gold-light),
+        2px 2px 0 rgba(90,50,30,.13);
+}
+
+.site-title:hover {
+    color: var(--burgundy-dark);
+}
+
+/* SUBTITLE */
+
+.site-subtitle {
+    margin: 5px 0 20px;
+    color: var(--burgundy);
+    font-size: clamp(1rem, 2.3vw, 1.35rem);
+    font-weight: 700;
+    letter-spacing: .11em;
+    text-transform: uppercase;
+}
+
+.site-subtitle span {
+    padding: 0 .25em;
     color: var(--gold);
+    font-size: .8em;
 }
 
 /* NAVIGATION */
 
-nav {
+.main-nav {
     display: flex;
+    align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 0;
-    margin-top: 30px;
-    border-top: 3px double var(--gold);
-    border-bottom: 3px double var(--gold);
-    background: var(--burgundy);
+    gap: 7px 13px;
+
+    min-height: 57px;
+    padding: 12px 10px;
+
+    border-top: 1px solid var(--burgundy);
 }
 
-nav a {
-    padding: 12px 28px;
-    color: var(--paper-light);
+.main-nav a {
+    color: var(--burgundy);
+    font-size: 1.03rem;
+    font-weight: 700;
+    letter-spacing: .035em;
     text-decoration: none;
-    font-size: 1.05rem;
-    font-weight: bold;
-    font-variant: small-caps;
-    letter-spacing: .08em;
+    text-transform: uppercase;
 }
 
-nav a:hover {
-    background: #68242c;
-    color: white;
+.main-nav a:hover {
+    color: var(--burgundy-dark);
+    text-decoration: underline;
+    text-decoration-color: var(--gold);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
 }
 
-/* MAIN CONTENT */
+.main-nav > span {
+    color: var(--gold);
+    font-size: .7rem;
+}
+
+/* EMPTY CONTENT AREA */
 
 main {
-    margin-top: 30px;
-    padding: 45px 65px;
-    background: var(--paper-light);
-    border: 5px double var(--border);
-    outline: 1px solid var(--burgundy);
-    outline-offset: 5px;
+    position: relative;
+    z-index: 1;
+
+    margin: 14px 0 0;
+    padding: 10px;
+
+    border: 8px solid #c9b77f;
+    background: rgba(238,231,211,.25);
+
+    box-shadow:
+        inset 0 0 0 1px rgba(255,255,255,.35);
 }
 
-section {
-    padding: 35px 0;
-    border-bottom: 1px solid var(--gold);
+main section {
+    min-height: 1px;
 }
 
-section:last-child {
-    border-bottom: none;
-}
+/* ACCESSIBILITY */
 
-.hero {
-    padding: 55px 0;
-    text-align: center;
-}
-
-.eyebrow {
-    color: var(--burgundy);
-    font-size: .85rem;
-    font-weight: bold;
-    font-variant: small-caps;
-    letter-spacing: .18em;
-}
-
-.intro {
-    max-width: 650px;
-    margin: 25px auto;
-    font-size: 1.4rem;
-}
-
-.link {
-    color: var(--burgundy);
-    font-weight: bold;
-    font-variant: small-caps;
-}
-
-.muted {
-    color: #88785c;
-    font-style: italic;
-}
-
-/* FOOTER */
-
-footer {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    padding: 35px 15px;
-    color: #735f42;
-    font-size: .85rem;
-    font-variant: small-caps;
+a:focus-visible {
+    outline: 2px solid #315f78;
+    outline-offset: 4px;
 }
 
 /* MOBILE */
 
 @media (max-width: 650px) {
     body {
-        padding: 15px;
+        padding: 10px;
     }
 
-    header {
-        padding: 45px 15px 25px;
+    .page-frame {
+        min-height: calc(100vh - 20px);
+        padding: 10px;
     }
 
-    nav a {
-        padding: 10px 15px;
+    .masthead {
+        min-height: 205px;
+        padding: 28px 12px 0;
+    }
+
+    .site-title {
+        font-size: clamp(3rem, 13vw, 5rem);
+    }
+
+    .site-subtitle {
+        margin-bottom: 15px;
+        font-size: .95rem;
+    }
+
+    .main-nav {
+        gap: 8px 10px;
+        padding: 13px 4px;
+    }
+
+    .main-nav a {
+        font-size: .92rem;
     }
 
     main {
-        padding: 25px;
+        border-width: 6px;
+        padding: 7px;
     }
 
-    footer {
-        flex-direction: column;
-        text-align: center;
+    .corner {
+        font-size: 26px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
     }
 }
