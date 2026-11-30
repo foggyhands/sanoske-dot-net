@@ -73,6 +73,25 @@ body {
     background: rgba(226,217,191,.75);
 }
 
+/* MASTHEAD HEADING AND CAT DECORATIONS */
+
+.masthead-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.masthead-text {
+    text-align: center;
+}
+
+.masthead-cat {
+    width: 120px;
+    height: 150px;
+    object-fit: contain;
+}
+
 /* DECORATIVE CORNERS */
 
 .corner {
@@ -221,6 +240,15 @@ a:focus-visible {
     .masthead {
         min-height: 205px;
         padding: 28px 12px 0;
+    }
+
+   .masthead-heading {
+      gap: 8px;
+    }
+   
+   .masthead-cat {
+      width: 65px;
+      height: 100px;
     }
 
     .site-title {
