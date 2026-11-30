@@ -87,9 +87,10 @@ body {
 }
 
 .masthead-cat {
-    width: 120px;
-    height: 150px;
+    width: 145px;
+    height: 170px;
     object-fit: contain;
+    flex-shrink: 0;
 }
 
 /* DECORATIVE CORNERS */
@@ -136,11 +137,12 @@ body {
     margin: 0;
     color: var(--burgundy);
     font-family: "Cokenvat";
-    font-size: clamp(3.5rem, 9vw, 6.5rem);
+    font-size: clamp(3rem, 7vw, 6.5rem);
     font-weight: normal;
     line-height: 1.2;
     letter-spacing: .015em;
     text-decoration: none;
+    white-space: nowrap;
 }
 
 /* SUBTITLE */
@@ -243,16 +245,16 @@ a:focus-visible {
     }
 
    .masthead-heading {
-      gap: 8px;
+        gap: 5px;
     }
-   
-   .masthead-cat {
-      width: 65px;
-      height: 100px;
+
+    .masthead-cat {
+        width: 65px;
+        height: 100px;
     }
 
     .site-title {
-        font-size: clamp(3rem, 13vw, 5rem);
+        font-size: clamp(2rem, 8vw, 3rem);
     }
 
     .site-subtitle {
