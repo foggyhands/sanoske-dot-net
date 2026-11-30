@@ -355,3 +355,35 @@ a:focus-visible {
     .masthead-cat { width: clamp(25px, 8vw, 42px); }
     .site-title { font-size: min(2.5rem, 11cqi); }
 }
+/* =========================================================
+   RABBIT MARGINALIA
+   ========================================================= */
+
+.page-frame {
+    display: flex;
+    flex-direction: column;
+}
+
+.rabbit-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: auto;
+    padding-top: 15px;
+    pointer-events: none;
+}
+
+.rabbit-footer img {
+    display: block;
+    width: clamp(48px, 9vw, 120px);
+    height: auto;
+    mix-blend-mode: multiply;
+}
+
+/* Mobile rabbits */
+
+@media (max-width: 650px) {
+    .rabbit-footer img {
+        width: clamp(38px, 12vw, 65px);
+    }
+}
