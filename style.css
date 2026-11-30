@@ -128,27 +128,18 @@ body {
     transform: rotate(135deg) scaleX(-1);
 }
 
-/* FRAKTUR TITLE */
+/* COKENVAT TITLE FONT */
 
 .site-title {
     display: inline-block;
     margin: 0;
     color: var(--burgundy);
-
-    font-family:
-        "UnifrakturMaguntia",
-        "Old English Text MT",
-        fantasy;
-
+    font-family: "Cokenvat", serif;
     font-size: clamp(3.5rem, 9vw, 6.5rem);
-    font-weight: 400;
+    font-weight: normal;
     line-height: 1.2;
     letter-spacing: .015em;
     text-decoration: none;
-
-    text-shadow:
-        1px 1px 0 var(--gold-light),
-        2px 2px 0 rgba(90,50,30,.13);
 }
 
 .site-title:hover {
