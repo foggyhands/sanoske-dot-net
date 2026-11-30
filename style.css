@@ -129,8 +129,8 @@ body {
 .site-subtitle {
     margin: 5px 0 20px;
     color: var(--burgundy);
-    font-size: clamp(1.2rem, 2.3vw, 1.75rem);
-    font-weight: 70;
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    font-weight: 400;
     letter-spacing: .11em;
     text-transform: uppercase;
 }
