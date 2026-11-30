@@ -134,16 +134,12 @@ body {
     display: inline-block;
     margin: 0;
     color: var(--burgundy);
-    font-family: "Cokenvat", serif;
+    font-family: "Cokenvat";
     font-size: clamp(3.5rem, 9vw, 6.5rem);
     font-weight: normal;
     line-height: 1.2;
     letter-spacing: .015em;
     text-decoration: none;
-}
-
-.site-title:hover {
-    color: var(--burgundy-dark);
 }
 
 /* SUBTITLE */
