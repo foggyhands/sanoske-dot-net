@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 100"><defs><g id="leaf"><path d="M0 0 Q-9 -8 -8 -17 Q-4 -15 0 -22 Q4 -15 8 -17 Q9 -8 0 0Z" fill="#75804a" stroke="#444d2d" stroke-width=".8"/><path d="M0 -1V-19 M0 -8L-5 -13 M0 -10L5 -15" fill="none" stroke="#c4b77b" stroke-width=".65"/></g><g id="flower">
+<path transform="rotate(0)" d="M0 1 C-9 -2 -9 -12 0 -10 C9 -12 9 -2 0 1Z" fill="#a20d43" stroke="#760b34" stroke-width=".7"/>
+<path transform="rotate(72)" d="M0 1 C-9 -2 -9 -12 0 -10 C9 -12 9 -2 0 1Z" fill="#a20d43" stroke="#760b34" stroke-width=".7"/>
+<path transform="rotate(144)" d="M0 1 C-9 -2 -9 -12 0 -10 C9 -12 9 -2 0 1Z" fill="#a20d43" stroke="#760b34" stroke-width=".7"/>
+<path transform="rotate(216)" d="M0 1 C-9 -2 -9 -12 0 -10 C9 -12 9 -2 0 1Z" fill="#a20d43" stroke="#760b34" stroke-width=".7"/>
+<path transform="rotate(288)" d="M0 1 C-9 -2 -9 -12 0 -10 C9 -12 9 -2 0 1Z" fill="#a20d43" stroke="#760b34" stroke-width=".7"/>
+<circle r="3.3" fill="#d4c18e" stroke="#886b35"/></g></defs><g transform="translate(300 0) rotate(90)">
+<path d="M50 0 C8 25 8 50 50 75 S92 125 50 150 S8 200 50 225 S92 275 50 300" fill="none" stroke="#514d2f" stroke-width="3"/><path d="M50 0 C8 25 8 50 50 75 S92 125 50 150 S8 200 50 225 S92 275 50 300" fill="none" stroke="#b59b61" stroke-width=".8"/>
+<path d="M31.8 15 Q44.3 -2 56.8 7" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(56.8 7) rotate(48) scale(.85)"/>
+<path d="M20.5 30 Q16.3 13 12.0 22" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(12.0 22) rotate(-48) scale(.85)"/>
+<path d="M20.5 45 Q33.0 28 45.5 37" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(45.5 37) rotate(48) scale(.85)"/>
+<path d="M31.8 60 Q21.9 43 12.0 52" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(12.0 52) rotate(-48) scale(.85)"/>
+<path d="M50.0 75 Q62.5 58 75.0 67" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(75.0 67) rotate(48) scale(.85)"/>
+<path d="M68.2 90 Q55.7 73 43.2 82" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(43.2 82) rotate(-48) scale(.85)"/>
+<path d="M79.5 105 Q83.7 88 88.0 97" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(88.0 97) rotate(48) scale(.85)"/>
+<path d="M79.5 120 Q67.0 103 54.5 112" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(54.5 112) rotate(-48) scale(.85)"/>
+<path d="M68.2 135 Q78.1 118 88.0 127" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(88.0 127) rotate(48) scale(.85)"/>
+<path d="M50.0 150 Q37.5 133 25.0 142" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(25.0 142) rotate(-48) scale(.85)"/>
+<path d="M31.8 165 Q44.3 148 56.8 157" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(56.8 157) rotate(48) scale(.85)"/>
+<path d="M20.5 180 Q16.3 163 12.0 172" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(12.0 172) rotate(-48) scale(.85)"/>
+<path d="M20.5 195 Q33.0 178 45.5 187" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(45.5 187) rotate(48) scale(.85)"/>
+<path d="M31.8 210 Q21.9 193 12.0 202" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(12.0 202) rotate(-48) scale(.85)"/>
+<path d="M50.0 225 Q62.5 208 75.0 217" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(75.0 217) rotate(48) scale(.85)"/>
+<path d="M68.2 240 Q55.7 223 43.2 232" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(43.2 232) rotate(-48) scale(.85)"/>
+<path d="M79.5 255 Q83.7 238 88.0 247" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(88.0 247) rotate(48) scale(.85)"/>
+<path d="M79.5 270 Q67.0 253 54.5 262" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(54.5 262) rotate(-48) scale(.85)"/>
+<path d="M68.2 285 Q78.1 268 88.0 277" stroke="#514d2f" stroke-width="1.2" fill="none"/><use href="#leaf" transform="translate(88.0 277) rotate(48) scale(.85)"/>
+<path d="M22.0 48 Q50 26 68 35" stroke="#514d2f" fill="none" stroke-width="1.2"/><use href="#flower" transform="translate(68 35) scale(.8)"/>
+<path d="M78.0 123 Q50 101 32 110" stroke="#514d2f" fill="none" stroke-width="1.2"/><use href="#flower" transform="translate(32 110) scale(.8)"/>
+<path d="M22.0 198 Q50 176 68 185" stroke="#514d2f" fill="none" stroke-width="1.2"/><use href="#flower" transform="translate(68 185) scale(.8)"/>
+<path d="M78.0 273 Q50 251 32 260" stroke="#514d2f" fill="none" stroke-width="1.2"/><use href="#flower" transform="translate(32 260) scale(.8)"/>
+</g></svg>
