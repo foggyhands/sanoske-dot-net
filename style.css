@@ -91,6 +91,7 @@ body {
     height: 170px;
     object-fit: contain;
     flex-shrink: 0;
+    white-space: nowrap;
 }
 
 /* DECORATIVE CORNERS */
@@ -228,6 +229,7 @@ a:focus-visible {
 /* MOBILE */
 
 @media (max-width: 650px) {
+
     body {
         padding: 5px;
     }
@@ -241,21 +243,33 @@ a:focus-visible {
 
     .masthead {
         min-height: 205px;
-        padding: 28px 12px 0;
+        padding: 20px 8px 0;
+        border-width: 15px;
     }
 
-   .masthead-heading {
-        gap: 5px;
+    /* TITLE AND CATS */
+
+    .masthead-heading {
+        width: 100%;
+        gap: 6px;
     }
 
     .masthead-cat {
-        width: 65px;
-        height: 100px;
+        width: clamp(38px, 12vw, 50px);
+        height: 75px;
+        flex-shrink: 0;
+    }
+
+    .masthead-text {
+        flex: 1;
+        min-width: 0;
+        max-width: none;
     }
 
     .site-title {
+        max-width: 100%;
         white-space: normal;
-        font-size: clamp(2rem, 8vw, 3rem);
+        font-size: clamp(1.6rem, 7vw, 2.5rem);
         line-height: 1;
     }
 
@@ -263,6 +277,8 @@ a:focus-visible {
         margin-bottom: 15px;
         font-size: .95rem;
     }
+
+    /* NAVIGATION */
 
     .main-nav {
         gap: 8px 10px;
@@ -273,10 +289,14 @@ a:focus-visible {
         font-size: .92rem;
     }
 
+    /* CONTENT */
+
     main {
         border-width: 6px;
         padding: 7px;
     }
+
+    /* CORNERS */
 
     .corner {
         font-size: 26px;
