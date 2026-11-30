@@ -3,6 +3,13 @@
    Style inspired by this AO3 skin: https://github.com/memorizingthedigitsofpi/medieval-times-AO3-skin
    ========================================================= */
 
+@font-face {
+    font-family: "Cokenvat";
+    src: url("fonts/CokenvatDemo-2veJ3.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
 
 :root {
     --paper: #e2d9bf;
