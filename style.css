@@ -53,7 +53,7 @@ body {
 
     background: var(--paper);
 
-    border: 35px solid transparent;
+    border: 75px solid transparent;
     border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
 
     box-shadow: 0 8px 25px rgba(0,0,0,.15);
