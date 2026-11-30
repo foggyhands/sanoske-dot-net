@@ -49,38 +49,14 @@ body {
     width: min(100%, 1180px);
     min-height: calc(100vh - 36px);
     margin: 0 auto;
-    padding: 14px;
-    overflow: hidden;
+    padding: 25px;
 
-    background:
-        radial-gradient(
-            ellipse at 50% 0%,
-            rgba(255,255,255,.32),
-            transparent 65%
-        ),
-        repeating-linear-gradient(
-            0deg,
-            rgba(95,69,35,.025) 0 1px,
-            transparent 1px 4px
-        ),
-        var(--paper);
+    background: var(--paper);
 
-    border: 1px solid #8e784e;
-    border-radius: 10px;
+    border: 35px solid transparent;
+    border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
 
-    box-shadow:
-        0 0 0 4px var(--gold),
-        0 0 0 6px #7e693f,
-        0 12px 35px rgba(0,0,0,.4);
-}
-
-.page-frame::before {
-    content: "";
-    position: absolute;
-    inset: 8px;
-    z-index: 0;
-    border: 1px solid var(--burgundy);
-    pointer-events: none;
+    box-shadow: 0 8px 25px rgba(0,0,0,.15);
 }
 
 /* MASTHEAD */
@@ -91,8 +67,11 @@ body {
     min-height: 220px;
     padding: 25px 24px 0;
     text-align: center;
-    border: 1px solid var(--burgundy);
-    background: rgba(226,217,191,.58);
+
+    border: 25px solid transparent;
+    border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
+
+    background: rgba(226,217,191,.75);
 }
 
 /* DECORATIVE CORNERS */
@@ -209,11 +188,10 @@ main {
     margin: 14px 0 0;
     padding: 10px;
 
-    border: 8px solid #c9b77f;
-    background: rgba(238,231,211,.25);
+    border: 35px solid transparent;
+    border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
 
-    box-shadow:
-        inset 0 0 0 1px rgba(255,255,255,.35);
+    background: rgba(238,231,211,.85);
 }
 
 main section {
