@@ -1,6 +1,7 @@
 /* =========================================================
-   SANOSKE — ARCHIVE
-   Style inspired by this AO3 skin: https://github.com/memorizingthedigitsofpi/medieval-times-AO3-skin
+   SYDNEY SANOSKE — PERSONAL ARCHIVE
+   vibe-coded alongside gpt 6.2 astra
+   style inspired by this AO3 skin: https://github.com/memorizingthedigitsofpi/medieval-times-AO3-skin
    ========================================================= */
 
 @font-face {
@@ -17,6 +18,8 @@
     --burgundy-dark: #760b34;
     --gold: #b59b61;
     --gold-light: #d4c18e;
+    --parchment-image: url("images/parchment.png");
+    --border-image: url("images/borders.png");
 }
 
 * {
@@ -32,7 +35,7 @@ body {
     margin: 0;
     padding: 12px;
     color: var(--ink);
-    background-image: url("https://64.media.tumblr.com/b435c5f4f58a551bc2a04d3baf0966ec/28df75b586705f4b-be/s1280x1920/5212a899bdbd5f65ccc29ed438adbf5c1fb1f3ee.png");
+    background-image: var(--parchment-image);
     background-repeat: repeat;
     background-position: center;
     background-attachment: fixed;
@@ -49,8 +52,7 @@ body {
     padding: 15px;
 
     border: 75px solid transparent;
-    border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
-
+    border-image: var(--border-image) 25% round;
     box-shadow: 0 8px 25px rgba(0,0,0,.15);
 }
 
@@ -64,9 +66,7 @@ body {
     text-align: center;
 
     border: 25px solid transparent;
-    border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
-
-    background: rgba(226,217,191,.75);
+    border-image: var(--border-image) 25% round;
 }
 
 /* MASTHEAD HEADING AND CAT DECORATIONS */
@@ -176,19 +176,19 @@ body {
 }
 
 .main-nav a {
+    color: var(--parchment);
     font-size: 1.03rem;
     font-weight: 700;
     letter-spacing: .035em;
     text-decoration: none;
     text-transform: uppercase;
+    transition: color .2s ease;
 }
 
-.main-nav a:hover {
+.main-nav a:hover,
+.main-nav a:focus-visible {
     color: white;
-    text-decoration: underline;
-    text-decoration-color: var(--gold);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
+    text-decoration: none;
 }
 
 .main-nav > span {
@@ -206,9 +206,7 @@ main {
     padding: 10px;
 
     border: 35px solid transparent;
-    border-image: url("https://64.media.tumblr.com/5b41b48ccce874ea293e7503e1dce1fd/ad2373978cc6ca4e-52/s640x960/422f4d1e1b61066e11832919423caba615241c68.png") 25% round;
-
-    background: rgba(238,231,211,.85);
+    border-image: var(--border-image) 25% round;
 }
 
 main section {
@@ -484,6 +482,33 @@ a:focus-visible {
     }
 }
 
+/* ARCHIVE CONTENT */
+
+main section {
+    padding: 25px 15px;
+    text-align: center;
+    scroll-margin-top: 20px;
+}
+
+main section:not(:last-child) {
+    border-bottom: 1px solid var(--gold);
+}
+
+main section h2 {
+    margin: 0 0 15px;
+    font-family: "Cokenvat", Georgia, serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-weight: normal;
+    color: var(--burgundy);
+}
+
+.wip {
+    color: var(--ink);
+    font-size: .9rem;
+    letter-spacing: .15em;
+    opacity: .65;
+}
+
 /* MOBILE */
 
 @media (max-width: 650px) {
@@ -503,14 +528,5 @@ a:focus-visible {
         bottom: -8px;
         right: -10px;
         width: 55px;
-    }
-}
-
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .sticker-layer {
-        display: none;
     }
 }
