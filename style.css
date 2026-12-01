@@ -382,7 +382,7 @@ main section h2 {
 
 .nav-container {
     position: relative;
-    margin-top: 25px;
+    margin-top: 1px;
 }
 
 /* Cats positioned relative to the navigation bar */
@@ -603,5 +603,154 @@ main section h2 {
         bottom: -8px;
         right: -10px;
         width: 55px;
+    }
+}
+
+/* =========================================================
+   FINAL MOBILE CORRECTIONS
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    html {
+        overflow-x: clip;
+    }
+
+    body {
+        padding: 5px;
+        overflow-x: clip;
+        background-attachment: scroll;
+        background-repeat: repeat;
+        background-position: center top;
+        background-size: auto;
+    }
+
+    /* PAGE CONTAINERS */
+
+    .page-frame {
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+        padding: 8px;
+        border-width: 15px;
+    }
+
+    .masthead {
+        min-width: 0;
+        min-height: 0;
+        padding: 20px 5px 0;
+        border-width: 10px;
+    }
+
+    /* CORRECT OVERSIZED VINES */
+
+    .vine-frame {
+        inset: -15px;
+
+        background-size:
+            14px 42px,
+            14px 42px,
+            42px 14px,
+            42px 14px;
+    }
+
+    /* TITLE */
+
+    .masthead-text {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .site-title {
+        font-size: min(2.5rem, 11cqi);
+        white-space: nowrap;
+        line-height: 1.2;
+    }
+
+    .site-subtitle {
+        font-size: 1rem;
+        margin-bottom: 15px;
+    }
+
+    /* CATS AND NAVIGATION */
+
+    .nav-container {
+        margin-top: 50px;
+        width: 100%;
+    }
+
+    .nav-container .masthead-cat {
+        width: 65px;
+        max-width: 25%;
+        height: auto;
+        transform: translateY(-80%);
+    }
+
+    .mobile-nav summary {
+        padding: 14px 5px;
+    }
+
+    /* ANIMATED STICKERS */
+
+    .sticker-knight {
+        top: -10px;
+        right: -10px;
+        width: 55px;
+        max-height: 75px;
+    }
+
+    .sticker-bird {
+        top: auto;
+        right: auto;
+        bottom: -8px;
+        left: -10px;
+        width: 35px;
+        max-height: 55px;
+    }
+
+    .sticker-rabbit {
+        bottom: -8px;
+        right: -10px;
+        width: 55px;
+        max-height: 75px;
+    }
+
+    /* CONTENT */
+
+    main {
+        min-width: 0;
+        max-width: 100%;
+        border-width: 8px;
+        padding: 5px;
+        margin-top: 12px;
+    }
+
+    main section {
+        padding: 25px 5px;
+        overflow-wrap: anywhere;
+    }
+
+    main section h2 {
+        font-size: 1.5rem;
+        line-height: 1.3;
+    }
+
+    .wip {
+        font-size: .8rem;
+    }
+}
+
+/* TABLET VINE CORRECTION */
+
+@media (min-width: 651px) and (max-width: 1000px) {
+
+    .vine-frame {
+        inset: -40px;
+
+        background-size:
+            36px 108px,
+            36px 108px,
+            108px 36px,
+            108px 36px;
     }
 }
