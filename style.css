@@ -382,3 +382,135 @@ a:focus-visible {
         width: clamp(38px, 12vw, 65px);
     }
 }
+
+/* CATS OVERLAYING NAVIGATION */
+
+.masthead-heading {
+    position: static;
+}
+
+.masthead-cat {
+    position: absolute;
+    bottom: 12px;
+    z-index: 5;
+    width: clamp(65px, 9vw, 120px);
+    height: auto;
+    pointer-events: none;
+}
+
+.masthead-heading > .masthead-cat:first-child {
+    left: 0;
+}
+
+.masthead-heading > .masthead-cat:last-child {
+    right: 0;
+}
+
+.main-nav {
+    padding-inline: clamp(65px, 10vw, 130px);
+}
+
+@media (max-width: 650px) {
+    .masthead-cat {
+        width: clamp(30px, 9vw, 48px);
+        bottom: 5px;
+    }
+
+    .main-nav {
+        padding-inline: 48px;
+    }
+}
+
+/* =========================================================
+   ANIMATED MANUSCRIPT MARGINALIA
+   ========================================================= */
+
+.sticker-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 6;
+    pointer-events: none;
+}
+
+.sticker {
+    position: absolute;
+    display: block;
+    height: auto;
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+}
+
+/* Knight: upper-right corner */
+
+.sticker-knight {
+    top: -40px;
+    right: -45px;
+    width: clamp(70px, 10vw, 140px);
+}
+
+/* Bird: right-hand margin */
+
+.sticker-bird {
+    top: 40%;
+    right: -55px;
+    width: clamp(50px, 8vw, 105px);
+}
+
+/* Rabbit: lower-right corner */
+
+.sticker-rabbit {
+    bottom: -25px;
+    right: -35px;
+    width: clamp(65px, 10vw, 130px);
+}
+
+/* TABLET */
+
+@media (min-width: 651px) and (max-width: 1000px) {
+
+    .sticker-knight {
+        top: -20px;
+        right: -25px;
+    }
+
+    .sticker-bird {
+        right: -30px;
+    }
+
+    .sticker-rabbit {
+        bottom: -15px;
+        right: -20px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .sticker-knight {
+        top: -10px;
+        right: -10px;
+        width: 55px;
+    }
+
+    .sticker-bird {
+        right: -12px;
+        width: 35px;
+    }
+
+    .sticker-rabbit {
+        bottom: -8px;
+        right: -10px;
+        width: 55px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sticker-layer {
+        display: none;
+    }
+}
