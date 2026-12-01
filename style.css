@@ -176,7 +176,7 @@ body {
 }
 
 .main-nav a {
-    color: var(--parchment);
+    color: var(--parchment-image);
     font-size: 1.03rem;
     font-weight: 700;
     letter-spacing: .035em;
